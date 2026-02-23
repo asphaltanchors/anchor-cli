@@ -239,7 +239,8 @@ def process_lby_file(
                 value_text = style(f"{p98_force_kN:.2f} kN", "32", use_color)
                 max_label = style("MAX", "33", use_color)
                 max_value_text = style(f"{max_force_kN:.2f} kN", "33", use_color)
-                print(f"{label} {ts_text}  {value_text}  {max_label} {max_value_text}")
+                test_id = style(file_path.stem, "1", use_color)
+                print(f"{test_id} {label} {ts_text}  {value_text}  {max_label} {max_value_text}")
                 if verbose:
                     print(f"  P98 force_kN: {p98_force_kN:.3f} at t={p98_time_s:.1f}s")
                     print(f"  Max force_kN: {max_force_kN:.3f} at t={max_time_s:.1f}s")
